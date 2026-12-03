@@ -1,0 +1,7 @@
+pillow
+pystray
+pynput
+pyttsx3
+psutil
+openai
+pywin32
